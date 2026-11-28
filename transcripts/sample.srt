@@ -1,0 +1,59 @@
+1
+00:00:00,000 --> 00:00:01,800
+Let's do a test of how fast is
+C++
+
+2
+00:00:01,800 --> 00:00:03,860
+versus Python. Here we're just
+going to create a
+
+3
+00:00:03,860 --> 00:00:06,260
+counter counting up to a really
+high number.
+
+4
+00:00:05,960 --> 00:00:07,980
+Now we're going to run with We
+Python.
+
+5
+00:00:08,000 --> 00:00:10,800
+can see that it takes 24.1
+seconds to run.
+
+6
+00:00:10,500 --> 00:00:12,420
+Now we're going to do the exact
+same thing
+
+7
+00:00:12,420 --> 00:00:14,640
+in C++. We're just going to have
+this counter
+
+8
+00:00:14,360 --> 00:00:16,560
+and then we can actually see the
+results.
+
+9
+00:00:16,360 --> 00:00:18,640
+So here we're going to actually
+just compile our
+
+10
+00:00:18,440 --> 00:00:20,240
+and code then we will run our C
+code
+
+11
+00:00:20,240 --> 00:00:22,520
+after that. Here we can see the
+C++ improvement.
+
+12
+00:00:22,740 --> 00:00:25,340
+is up to 20 times faster than
+Python.

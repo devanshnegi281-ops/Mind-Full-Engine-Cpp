@@ -1,0 +1,123 @@
+1
+00:00:00,480 --> 00:00:02,380
+(Transcribed by TurboScribe. Go Unlimited to remove this message.) Here's how to get started with C++ in
+
+2
+00:00:02,380 --> 00:00:03,940
+VS Code in 60 seconds.
+
+3
+00:00:04,140 --> 00:00:06,060
+First, you need a compiler installed.
+
+4
+00:00:06,300 --> 00:00:07,900
+You can check if you already have one
+
+5
+00:00:07,900 --> 00:00:10,100
+by opening the terminal and running a version
+
+6
+00:00:10,100 --> 00:00:10,560
+command.
+
+7
+00:00:10,800 --> 00:00:12,260
+You can check out our docs for a
+
+8
+00:00:12,260 --> 00:00:14,660
+full step-by-step tutorial for installation based
+
+9
+00:00:14,660 --> 00:00:15,880
+on your operating system.
+
+10
+00:00:16,100 --> 00:00:17,840
+Once the compiler is set up, you need
+
+11
+00:00:17,840 --> 00:00:19,960
+to install the C C++ extension.
+
+12
+00:00:20,260 --> 00:00:22,480
+This will give you C++ language features built
+
+13
+00:00:22,480 --> 00:00:25,220
+right into VS Code, like IntelliSense and debugging.
+
+14
+00:00:25,220 --> 00:00:27,460
+When you install this extension for the first
+
+15
+00:00:27,460 --> 00:00:29,860
+time, you get this really nice welcome experience.
+
+16
+00:00:30,180 --> 00:00:32,280
+From here, you can click select the default
+
+17
+00:00:32,280 --> 00:00:34,920
+compiler, and you should see your compiler listed.
+
+18
+00:00:35,220 --> 00:00:37,520
+So now, let's create a basic Hello World
+
+19
+00:00:37,520 --> 00:00:38,540
+C++ program.
+
+20
+00:00:38,820 --> 00:00:40,960
+And I'll just use Copilot to generate the
+
+21
+00:00:40,960 --> 00:00:41,220
+code.
+
+22
+00:00:41,760 --> 00:00:43,540
+Now, we can run this by clicking the
+
+23
+00:00:43,540 --> 00:00:45,040
+play icon in the top right.
+
+24
+00:00:45,360 --> 00:00:47,400
+If you haven't yet set your default compiler,
+
+25
+00:00:47,560 --> 00:00:49,520
+it will ask you to now, and then
+
+26
+00:00:49,520 --> 00:00:50,980
+it will take just a second to build,
+
+27
+00:00:51,180 --> 00:00:53,180
+and once that succeeds, you will see the
+
+28
+00:00:53,180 --> 00:00:54,440
+debugger experience appear.
+
+29
+00:00:54,440 --> 00:00:57,420
+Once the program finishes running, head back over
+
+30
+00:00:57,420 --> 00:00:59,340
+to the terminal, and you will see Hello
+
+31
+00:00:59,340 --> 00:00:59,680
+World.
