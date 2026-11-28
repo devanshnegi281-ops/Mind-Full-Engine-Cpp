@@ -1,0 +1,11 @@
+# Mindful Feed Engine - demonstration filter terms (one word or phrase per line).
+# Lines starting with '#' and blank lines are ignored. Matching is case-insensitive,
+# whole-word/whole-phrase, and punctuation/spacing-insensitive.
+# These are EXAMPLES only: keyword matching cannot understand context and is not
+# comprehensive moderation. Edit freely - no recompile needed.
+spoiler
+clickbait
+you won't believe
+shocking truth
+rage bait
+doomscroll

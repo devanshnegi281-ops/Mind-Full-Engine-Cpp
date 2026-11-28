@@ -1,0 +1,27 @@
+{
+  "library_directory": "videos",
+  "caption_directory": "transcripts",
+  "filter_terms_file": "config/filter_terms.txt",
+  "brainrot_terms_file": "config/brainrot_terms.txt",
+  "brainrot_penalty_strength": 20,
+  "brainrot_min_words": 50,
+  "reject_any_match": true,
+  "allow_repeat": false,
+  "log_level": "warn",
+  "session_tokens": 5,
+  "break_message": "You've reached your viewing limit. Take a mindful break.",
+
+  "informational": 0.20,
+  "metadata": 0.10,
+  "captions": 0.40,
+  "freshness": 0.05,
+  "relevance": 0.15,
+  "quality": 0.10,
+
+  "nutrition_weight": 0.85,
+  "category_weight": 0.15,
+
+  "category_value":      { "educational": 90, "documentary": 80, "news": 60, "entertainment": 40 },
+  "category_relevance":  { "educational": 90, "documentary": 70, "news": 50, "entertainment": 30 },
+  "category_preference": { "educational": 100, "documentary": 70, "news": 50, "entertainment": 20 }
+}

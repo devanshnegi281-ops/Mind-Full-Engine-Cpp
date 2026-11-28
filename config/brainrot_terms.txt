@@ -1,0 +1,25 @@
+# Brainrot phrases checked ONLY in captions (one word/phrase per line, '#' = comment).
+# A hit does NOT filter the video; it lowers the captions score (see README).
+# Matching is whole-word/phrase and case-insensitive. This is a manual demo list:
+# slang changes fast, and keyword matching cannot judge context (e.g. a video
+# *explaining* the slang is penalised too). Ambiguous words with ordinary meanings
+# (sigma, cooked, mid, slay, ohio) are intentionally left out - add them at your own risk.
+skibidi
+skibidi toilet
+rizz
+rizzler
+gyatt
+fanum tax
+sigma male
+sigma grindset
+mewing
+looksmaxxing
+aura points
+bussin
+no cap
+brainrot
+brain rot
+delulu
+npc energy
+grimace shake
+Sigma, boink.
